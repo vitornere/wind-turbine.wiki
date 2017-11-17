@@ -49,6 +49,7 @@ https://medium.com/grupy-rn/criando-api-rest-com-django-rest-framework-1-10-e772
 ### Configuração Ambiente
 
 * Docker
+
 Docker é uma plataforma Open Source escrito em Go, que é uma linguagem de programação de alto desempenho desenvolvida dentro do Google, possibilita o empacotamento de uma aplicação ou ambiente inteiro dentro de um container, e a partir desse momento o ambiente inteiro torna-se portável para qualquer outro Host que contenha o Docker instalado.
 
 Isso reduz drasticamente o tempo de deploy de alguma infraestrutura ou até mesmo aplicação, pois não há necessidade de ajustes de ambiente para o correto funcionamento do serviço, o ambiente é sempre o mesmo, a configuração é feita uma vez e pode ser replicada quantas vezes quiser.
