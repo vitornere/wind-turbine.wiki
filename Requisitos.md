@@ -1,4 +1,3 @@
-# Requisitos
 Nesta seção listamos os requisitos definidos para a implementação do sistema, utilizando o modelo de elicitação de requisitos da metodologia ágil, com a definição de Epics, features e stories.
 
 ## Epic
