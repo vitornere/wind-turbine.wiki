@@ -59,7 +59,6 @@ No Raspberry Pi instalou-se o sistema operacional (inserir o SO), além dos cont
 1. http://andremenegassi.com.br/blog/index.php/spa-single-page-application-e-restrestful-o-que-e/
 1. https://becode.com.br/o-que-e-api-rest-e-restful/
 1. https://www.devmedia.com.br/guia/mongodb-express-angular-e-node-js/34007
-1. https://www.devmedia.com.br/guia/mongodb-express-angular-e-node-js/34007
 1. https://www.devmedia.com.br/guia/ionic/38372
 1. http://www.ictea.com/cs/knowledgebase.php?action=displayarticle&id=8649&language=portuguese-pt
 1. https://medium.com/grupy-rn/criando-api-rest-com-django-rest-framework-1-10-e77208f7e5b9
