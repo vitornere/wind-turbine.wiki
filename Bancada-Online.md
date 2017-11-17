@@ -9,7 +9,7 @@ Com a aplicação o usuário poderá realizar um monitoramento completo sobre es
 
 ### Solução de Software
 
-Duas aplicaçõe, uma mobile utilizando Ionic e outra Web utilizando Angular, estas aplicações somente exibem os dados de acordo com os requisitos estabelecidos nos requisitos, o processamento dos dados deve ser realizado na API, como filtragem em um intervalo de tempo e persistência no banco, e através da arquitetura tais dados são enviados para quando solicitados para a aplicação referente, web ou mobile.
+Duas aplicações, uma mobile utilizando Ionic e outra Web utilizando Angular, estas aplicações somente exibem os dados de acordo com os requisitos estabelecidos nos requisitos, o processamento dos dados deve ser realizado na API, como filtragem em um intervalo de tempo e persistência no banco, e através da arquitetura tais dados são enviados para quando solicitados para a aplicação referente, web ou mobile.
 
 Os dados são adquiridos utilizando sensores de fabricação caseira desenvolvidos pelos alunos de Eletrônica pertencentes a equipe. Estes sensores coletam os dados e enviam para um MSP430, que realiza o processamento necessário e envia os mesmos para a API, que realiza a persistência dos mesmos, o diagrama de pacotes, exemplifica visualmente como é realizado essa comunicação.
 
