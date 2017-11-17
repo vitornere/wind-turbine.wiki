@@ -40,7 +40,7 @@ Python é uma linguagem de propósito geral de alto nível, multi paradigma, sup
 
 A Django Rest Framework é uma biblioteca Django que viabiliza de forma simples a criação de API REST em projetos django proporcionando maior produtividade na criação das API. A API trata-se de um conjunto de rotinas e padrões estabelecidos e documentados por uma aplicação A, para que outras aplicações consigam utilizar as funcionalidades desta aplicação A, sem precisar conhecer detalhes da implementação do software. Em outras palavras, a comunicação entre aplicações e entre os usuários. [[6]](https://medium.com/grupy-rn/criando-api-rest-com-django-rest-framework-1-10-e77208f7e5b9)
 
-### Configuração Ambiente
+### Configuração de Ambiente
 
 * Docker
 
