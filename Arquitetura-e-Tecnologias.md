@@ -4,7 +4,7 @@ Sendo que o REST foi utilizado para realizar a comunicação dos dados entre as 
    
 ### Single Page Aplication - SPA
 
-SPA – Single Page Application é uma modelo de desenvolvimento de aplicações Web e Mobile, trazendo como principal característica menos codificação no server-side e mais no client-side, dessa forma a aplicação estará contida toda ou quase toda no cliente (dentro do navegador Web). Pode-se dizer que é praticamente uma aplicação Desktop rodando sob o navegador.
+SPA (Single Page Application) é uma modelo de desenvolvimento de aplicações Web e Mobile, trazendo como principal característica menos codificação no server-side e mais no client-side, dessa forma a aplicação estará contida toda ou quase toda no cliente (dentro do navegador Web). Pode-se dizer que é praticamente uma aplicação Desktop rodando sob o navegador.
 
 http://andremenegassi.com.br/blog/index.php/spa-single-page-application-e-restrestful-o-que-e/
 
@@ -19,32 +19,44 @@ https://becode.com.br/o-que-e-api-rest-e-restful/
 ![](https://i.imgur.com/0DAAEp7.png)
 
 ### Tecnologias utilizadas
-Angular
+* Angular
+
 O angular é um framework JavaScript que simplifica a construção da interface de usuário, além do desenvolvimento de aplicações client-side diferenciadas, sejam elas para a web, mobile ou desktop.
+
 https://www.devmedia.com.br/guia/mongodb-express-angular-e-node-js/34007
-Apache2
+
+* Apache2
+
 O apache é o servidor web open-source mais utilizado no mundo, foi utilizado para subir o website e a API
-Ionic 
+
+* Ionic 
+
 O Ionic é um framework open source para desenvolvimento de aplicativos móveis multiplataforma. Por meio da implementação do app utilizando tecnologias comumente utilizadas na construção do Front-end de soluções web: HTML, CSS e JavaScript. No entanto, como diferencial em relação ao framework que adota como base, o Apache Cordova, traz recursos que simplificam ainda mais o desenvolvimento e dão ao app um aspecto mais profissional.
 
 Esses diferenciais estão relacionados ao conjunto de componentes visuais que pode-se utilizar para construção do front-end da solução, assim como ao fato do Ionic trazer consigo outra linguagem e framework para prover uma solução de mais alto nível em termos de código e, consequentemente, projeto, o TypeScript e o Angular.
 https://www.devmedia.com.br/guia/ionic/38372
 	
-Python (Django Rest-Framework)
+* Python (Django Rest-Framework)
+
 Python é uma linguagem de propósito geral de alto nível, multi paradigma, suporta o paradigma orientado a objetos, imperativo, funcional e procedural. Possui tipagem dinâmica e uma de suas principais características é permitir a fácil leitura do código e exigir poucas linhas de código se comparado ao mesmo programa em outras linguagens. 
+
 http://www.ictea.com/cs/knowledgebase.php?action=displayarticle&id=8649&language=portuguese-pt
+
 A Django Rest Framework é uma biblioteca Django que viabiliza de forma simples a criação de API REST em projetos django proporcionando maior produtividade na criação das API. A API trata-se de um conjunto de rotinas e padrões estabelecidos e documentados por uma aplicação A, para que outras aplicações consigam utilizar as funcionalidades desta aplicação A, sem precisar conhecer detalhes da implementação do software. Em outras palavras, a comunicação entre aplicações e entre os usuários. 
+
 https://medium.com/grupy-rn/criando-api-rest-com-django-rest-framework-1-10-e77208f7e5b9
 
 ### Configuração Ambiente
-Docker
+
+* Docker
 Docker é uma plataforma Open Source escrito em Go, que é uma linguagem de programação de alto desempenho desenvolvida dentro do Google, possibilita o empacotamento de uma aplicação ou ambiente inteiro dentro de um container, e a partir desse momento o ambiente inteiro torna-se portável para qualquer outro Host que contenha o Docker instalado.
 
 Isso reduz drasticamente o tempo de deploy de alguma infraestrutura ou até mesmo aplicação, pois não há necessidade de ajustes de ambiente para o correto funcionamento do serviço, o ambiente é sempre o mesmo, a configuração é feita uma vez e pode ser replicada quantas vezes quiser.
 https://www.mundodocker.com.br/o-que-e-docker/
 
-Raspberry Pi 3
+* Raspberry Pi
 
 ### Instalação do ambiente.
+
 No Raspberry Pi instalou-se o sistema operacional (inserir o SO), além dos container docker que possuem as configurações necessárias para possibilitar que tanto a API, quanto o website fiquem online.
 
