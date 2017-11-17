@@ -7,7 +7,7 @@ A aplicação possui o propósito de facilitar a aquisição e monitoramento dos
 
 Com a aplicação o usuário poderá realizar um monitoramento completo sobre estes dados, como comparar um destes dados em dois períodos de tempo, realizar o download de um intervalo qualquer, visualizar os dados em tempo real, filtrar somente os dados que o usuário queira visualizar, dentre outras funcionalidades, nas quais serão descritas com maior detalhe na secção de requisitos.
 
-# Solução de Software.
+### Solução de Software
 
 Duas aplicaçõe, uma mobile utilizando Ionic e outra Web utilizando Angular, estas aplicações somente exibem os dados de acordo com os requisitos estabelecidos nos requisitos, o processamento dos dados deve ser realizado na API, como filtragem em um intervalo de tempo e persistência no banco, e através da arquitetura tais dados são enviados para quando solicitados para a aplicação referente, web ou mobile.
 
