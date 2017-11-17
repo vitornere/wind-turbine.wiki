@@ -1,6 +1,4 @@
-# Descrição
-
-Este seção descreve a arquitetura e funcionalidades da aplicação responsável pelo monitoramento do aerogerador de eixo vertical desenvolvido pelos alunos de Projeto Integrador 2 da Universidade de Brasília.
+Este seção descreve a arquitetura e tecnologias da aplicação responsável pelo monitoramento do aerogerador de eixo vertical desenvolvido pelos alunos de Projeto Integrador 2 da Universidade de Brasília.
 
 Esta aplicação será disponibilizada na versão mobile para dispositivos android, e também em um website, sendo que o mesmo pode ser acessado através do domínio “aerogerador.unb”, porém este encontra-se disponível somente através de um HotSpot WI-FI na rede “aerogerador” que pode ser acessado próximo ao aerogerador. Com relação a versão mobile, esta pode ser baixada na playstore(Em breve).
 
