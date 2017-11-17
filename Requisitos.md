@@ -18,7 +18,7 @@ Eu como usuário, quero visualizar os dados em tempo real, para que assim eu pos
 
 **Critérios de aceitação**
 
-Exibir os dados coletados em tempo real.
+A frequência de atualização deverá ser de acordo com o requisito não funcional RNF01.
 
 * F01US02 - Visualizar gráfico dos dados em tempo real.
 
@@ -65,8 +65,8 @@ Realizar a criação de um container docker, para facilitar o deploy da aplicaç
 ## Requisitos não-funcionais.
 
 * RNF01 - O sistema deve garantir a visualização em tempo real dos dados.
+  * Frequência: 1 segundo
 
-Máximo: 1 segundo de atraso
 * RNF02 - O sistema deve garantir o acesso da bancada via dispositivo mobile
 
 Apenas dispositivos android
