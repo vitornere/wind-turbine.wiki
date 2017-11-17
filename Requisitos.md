@@ -12,7 +12,7 @@ Nesta seção listamos os requisitos definidos para a implementação do sistema
 
 ## User Stories
 
-* F01US01 - Visualizar dados em tempo real.
+* F01US01 - [Mobile][Web] Visualizar dados em tempo real.
 
 Eu como usuário, quero visualizar os dados em tempo real, para que assim eu possa ter uma noção instantânea sobre o aerogerador.
 
@@ -20,15 +20,16 @@ Eu como usuário, quero visualizar os dados em tempo real, para que assim eu pos
 
 A frequência de atualização deverá ser de acordo com o requisito não funcional RNF01.
 
-* F01US02 - Visualizar gráfico dos dados em tempo real.
+* F01US02 - [Web] Visualizar gráfico dos dados em tempo real.
 
 Eu como usuário, desejo visualizar um gráfico dos dados em tempo real, para que assim eu possa ter uma melhor noção referente ao comportamento do aerogerador.
 
 **Critérios de aceitação**
 
 Exibir gráfico em linha sobre todos os dados.
+A frequência de atualização deverá ser de acordo com o requisito não funcional RNF01.
 
-* F01US03 - Comparar dados ao longo do tempo.
+* F01US03 - [Mobile] Comparar dados ao longo do tempo.
 
 Eu como usuário, desejo comparar os dados existentes em dois intervalos de tempo diferentes, para que eu posso ter uma melhor noção sobre a variação neste período.
 
@@ -36,7 +37,7 @@ Eu como usuário, desejo comparar os dados existentes em dois intervalos de temp
 
 Exibir um gráfico em linha contendo um dado específico em dois períodos de tempo fornecidos.
 
-* F01US04 - Verificar valores máximos e mínimos.
+* F01US04 - [Mobile] Verificar valores máximos e mínimos.
 
 Eu como usuário, quero visualizar os valores máximos e mínimos de um dado da turbina, em um determinado período de tempo, para que eu possa analisar melhor o desempenho da turbina.
 
@@ -44,7 +45,7 @@ Eu como usuário, quero visualizar os valores máximos e mínimos de um dado da 
 
 Exibir as datas e os valores, máximos e mínimos, sobre um dado da turbina.
 
-* F02US05 - Realizar o download.
+* F02US05 - [Mobile][Web] Realizar o download.
 
 Eu como usuário, quero realizar o download dos dados em qualquer período de tempo,  para que eu possa armazenar estes dados.
 
