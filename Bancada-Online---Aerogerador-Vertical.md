@@ -1,4 +1,4 @@
-# Sobre a aplicação
+## Sobre a aplicação
 
 A aplicação possui o propósito de facilitar a aquisição e monitoramento dos dados gerados pelo aerogerador, sendo que estes dados e suas respectivas métricas:
 * Velocidade do vento em metros por segundo.
