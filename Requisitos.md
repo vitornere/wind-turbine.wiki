@@ -16,7 +16,7 @@ Nesta seção listamos os requisitos definidos para a implementação do sistema
 
 Eu como usuário, quero visualizar os dados em tempo real, para que assim eu possa ter uma noção instantânea sobre o aerogerador.
 
-Critérios de aceitação
+**Critérios de aceitação**
 
 Exibir os dados coletados em tempo real.
 
@@ -24,7 +24,7 @@ Exibir os dados coletados em tempo real.
 
 Eu como usuário, desejo visualizar um gráfico dos dados em tempo real, para que assim eu possa ter uma melhor noção referente ao comportamento do aerogerador.
 
-Critérios de aceitação
+**Critérios de aceitação**
 
 Exibir gráfico em linha sobre todos os dados.
 
@@ -32,7 +32,7 @@ Exibir gráfico em linha sobre todos os dados.
 
 Eu como usuário, desejo comparar os dados existentes em dois intervalos de tempo diferentes, para que eu posso ter uma melhor noção sobre a variação neste período.
 
-Critérios de aceitação
+**Critérios de aceitação**
 
 Exibir um gráfico em linha contendo um dado específico em dois períodos de tempo fornecidos.
 
@@ -40,7 +40,7 @@ Exibir um gráfico em linha contendo um dado específico em dois períodos de te
 
 Eu como usuário, quero visualizar os valores máximos e mínimos de um dado da turbina, em um determinado período de tempo, para que eu possa analisar melhor o desempenho da turbina.
 
-Critérios de aceitação
+**Critérios de aceitação**
 
 Exibir as datas e os valores, máximos e mínimos, sobre um dado da turbina.
 
@@ -48,7 +48,7 @@ Exibir as datas e os valores, máximos e mínimos, sobre um dado da turbina.
 
 Eu como usuário, quero realizar o download dos dados em qualquer período de tempo,  para que eu possa armazenar estes dados.
 
-Critérios de aceitação
+**Critérios de aceitação**
 
 Download em csv.
 
