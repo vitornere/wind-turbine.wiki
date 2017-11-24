@@ -1,4 +1,7 @@
-# Aerogerador Vertical de Pequeno Porte - Bancada Online
+# Aerogerador Vertical de Pequeno Porte
+## Bancada Online
+
+### Finalidade
 
 A aplicação possui o propósito de facilitar a aquisição e monitoramento dos dados gerados pelo aerogerador, sendo que estes dados e suas respectivas métricas são:
 
