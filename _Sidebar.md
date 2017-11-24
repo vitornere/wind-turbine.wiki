@@ -1,3 +1,4 @@
+![](https://i.imgur.com/TAAAlWh.png)
 ## **Aerogerador Vertical**
 * [Licensa](https://github.com/vitornere/wind-turbine/blob/devel/LICENSE)
 * [Manual do Usuário](https://github.com/vitornere/wind-turbine/wiki/Manual-do-Usu%C3%A1rio)
