@@ -16,7 +16,7 @@ Com a aplicação o usuário poderá realizar um monitoramento completo sobre es
 
 Duas aplicações, uma mobile utilizando Ionic e outra Web utilizando Angular, estas aplicações exibem os dados de acordo com os requisitos estabelecidos, o processamento dos dados deve ser realizado na API, como filtragem em um intervalo de tempo e persistência no banco, e através da arquitetura tais dados são enviados para quando solicitados para a aplicação referente, web ou mobile.
 
-Os dados são adquiridos utilizando sensores, que exceto pelo anemômetro, são de fabricação própria desenvolvidos pelos alunos de Eletrônica pertencentes a equipe. Estes sensores coletam os dados e enviam para um MSP430, que realiza o processamento necessário e envia os mesmos para a API, que realiza a persistência dos mesmos, o diagrama de pacotes, localizado na [Seção de Arquitetura e Tecnologias](https://github.com/vitornere/wind-turbine/wiki/Arquitetura-e-Tecnologias), exemplifica visualmente como é realizado essa comunicação.
+Os dados são adquiridos utilizando sensores, que exceto pelo anemômetro, são de fabricação própria desenvolvidos pelos alunos de Eletrônica pertencentes a equipe. Estes sensores coletam os dados e enviam para um MSP430, que realiza o processamento necessário e envia os mesmos para a API, que realiza a persistências, o diagrama de pacotes, localizado na [Seção de Arquitetura e Tecnologias](https://github.com/vitornere/wind-turbine/wiki/Arquitetura-e-Tecnologias), exemplifica visualmente como é realizado essa comunicação.
 
 ### Integrantes
 
