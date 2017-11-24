@@ -1,4 +1,3 @@
-## Políticas de GIT
 ### Commit
  * Em inglês.
  * Suscintos e resumidos.
@@ -9,7 +8,9 @@
  * No janela de edição do commit, deve-se inserir as seguintes informações:
 
 `Commit description`
+
 `Signed-off-by: Name of the commiter <email@email.com>`
+
 `Signed-off-by: Name of second commiter <email@email.com>` -> Em caso de pareamento
 
 ### Branches
