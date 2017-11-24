@@ -1,22 +1,24 @@
 ## **Aerogerador Vertical**
-* [Licensa]
+* [Licensa](https://github.com/vitornere/wind-turbine/wiki/Licensa)
+* [Manual do Usuário](https://github.com/vitornere/wind-turbine/wiki/Manual-do-Usu%C3%A1rio)
 
 ### Documentos
-* [Política de Repositório]
+* [Política de Repositório](https://github.com/vitornere/wind-turbine/wiki/Pol%C3%ADtica-de-Reposit%C3%B3rio)
 * [Requisitos](https://github.com/vitornere/wind-turbine/wiki/Requisitos)
 * [Arquitetura e Tecnologias](https://github.com/vitornere/wind-turbine/wiki/Arquitetura-e-Tecnologias)
 
 ### Implementação
-* [Mobile]
-* [Web]
-* [API]
-* [Teste]
+* [Mobile](https://github.com/vitornere/wind-turbine/wiki/Mobile)
+* [Web](https://github.com/vitornere/wind-turbine/wiki/Web)
+* [API](https://github.com/vitornere/wind-turbine/wiki/API)
+* [Teste](https://github.com/vitornere/wind-turbine/wiki/Teste)
 
 ### Tutoriais
-* [Ambiente API]
-* [Ambiente Mobile]
-* [Ambiente Web]
-* [Ambiente Docker]
+* [Ambiente API](https://github.com/vitornere/wind-turbine/wiki/Ambiente-API)
+* [Ambiente Mobile](https://github.com/vitornere/wind-turbine/wiki/Ambiente-Mobile)
+* [Ambiente Web](https://github.com/vitornere/wind-turbine/wiki/Ambiente-Web)
+* [Ambiente Docker](https://github.com/vitornere/wind-turbine/wiki/Ambiente-Docker)
+* [Deploys](https://github.com/vitornere/wind-turbine/wiki/Deploys)
 
 ### Ferramentas de Desenvolvimento
 
