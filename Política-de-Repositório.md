@@ -22,6 +22,6 @@
 ### Merge
  * O merge deve ser realizado por outra pessoa ou pessoas, que não tenham trabalhado na implementação daquele funcionalidade.
 
-## Ferramenta de Integração Contínua
+### Ferramenta de Integração Contínua
 * A ferramenta utilizada para integração contínua aplicada em nosso projeto será o TRAVIS-CI, que através da cobertura de testes irá validar se a aplicação está se comportando conforme a maneira esperada de acordo com as alterações efetuadas dentro das branches de desenvolvimento.
 Essa validação é feita através de cada build automatizado que inclui os testes para detectar os erros de integração.
