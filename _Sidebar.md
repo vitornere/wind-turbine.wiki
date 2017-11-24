@@ -1,13 +1,20 @@
 ![](https://i.imgur.com/TAAAlWh.png)
 ## **Aerogerador Vertical**
 * [Licensa](https://github.com/vitornere/wind-turbine/blob/devel/LICENSE)
-* [Manual do Usuário](https://github.com/vitornere/wind-turbine/wiki/Manual-do-Usu%C3%A1rio)
 
 ### Documentos
 * [Política de Repositório](https://github.com/vitornere/wind-turbine/wiki/Pol%C3%ADtica-de-Reposit%C3%B3rio)
 * [Requisitos](https://github.com/vitornere/wind-turbine/wiki/Requisitos)
-* [Arquitetura e Tecnologias](https://github.com/vitornere/wind-turbine/wiki/Arquitetura-e-Tecnologias)
+* [Manual do Usuário](https://github.com/vitornere/wind-turbine/wiki/Manual-do-Usu%C3%A1rio)
 
+### Arquitetura e Tecnolgias
+* [Arquitetura e Tecnologias](https://github.com/vitornere/wind-turbine/wiki/Arquitetura-e-Tecnologias)
+* [Tecnologias Utilizadas]()
+* [Arquitetura]()
+* [Diagrama de Pacotes]()
+* [Diagrama de Sequência]()
+* [Diagrama de Domínio]()
+* [Algo mais?]()
 ### Implementação
 * [Mobile](https://github.com/vitornere/wind-turbine/wiki/Mobile)
 * [Web](https://github.com/vitornere/wind-turbine/wiki/Web)
