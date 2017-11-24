@@ -1,3 +1,5 @@
+# Aerogerador Vertical de Pequeno Porte - Bancada Online
+
 A aplicação possui o propósito de facilitar a aquisição e monitoramento dos dados gerados pelo aerogerador, sendo que estes dados e suas respectivas métricas são:
 
 * Velocidade do vento em metros por segundo.
@@ -13,7 +15,7 @@ Duas aplicações, uma mobile utilizando Ionic e outra Web utilizando Angular, e
 
 Os dados são adquiridos utilizando sensores, que exceto pelo anemômetro, são de fabricação própria desenvolvidos pelos alunos de Eletrônica pertencentes a equipe. Estes sensores coletam os dados e enviam para um MSP430, que realiza o processamento necessário e envia os mesmos para a API, que realiza a persistência dos mesmos, o diagrama de pacotes, localizado na [Seção de Arquitetura e Tecnologias](https://github.com/vitornere/wind-turbine/wiki/Arquitetura-e-Tecnologias), exemplifica visualmente como é realizado essa comunicação.
 
-###Integrantes
+### Integrantes
 
 | Developer           | Github                                                 | Email                         |
 |---------------------|--------------------------------------------------------|-------------------------------|
