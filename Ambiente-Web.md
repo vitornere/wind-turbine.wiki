@@ -28,5 +28,5 @@ Subir os contêineres gerados pelo _Docker Compose_.
 2. `wind-turbine/web$ docker build -t turbina .` Criar uma imagem do diretório atual.
 3. `wind-turbine/web$ docker run -p 8080:80 turbina ` Rodar o contêiner na porta 8080.
 
-Pronto você pode acessar a api na porta 8000 do seu host.
+Pronto você pode acessar a aplicação web na porta 8080 do seu navegador
 
