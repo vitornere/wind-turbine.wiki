@@ -25,7 +25,6 @@
 * [Ambiente API](https://github.com/vitornere/wind-turbine/wiki/Ambiente-API)
 * [Ambiente Mobile](https://github.com/vitornere/wind-turbine/wiki/Ambiente-Mobile)
 * [Ambiente Web](https://github.com/vitornere/wind-turbine/wiki/Ambiente-Web)
-* [Ambiente Docker](https://github.com/vitornere/wind-turbine/wiki/Ambiente-Docker)
 * [Deploys](https://github.com/vitornere/wind-turbine/wiki/Deploys)
 
 ### Ferramentas de Desenvolvimento
