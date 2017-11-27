@@ -13,13 +13,13 @@ Esta secção descreve os requisitos e tecnologias necessários para a implanta�
 
 Pronto seu sistema já esta pronto para o desenvolvimento.
 
-# Comandos uteis.
-## Rodar aplicativo direto pelo celular com depuração pelo console do terminal associado.
-* wind-turbine/mobile$ npm runAdroid
+# Comandos uteis já configurados.
+## Rodar aplicativo direto pelo celular com depuração pelo terminal.
+* `wind-turbine/mobile$ npm runAdroid`
 ## Rodar o aplicativo no navegador
-* wind-turbine/mobile$ npm start
+* `wind-turbine/mobile$ npm start`
 ## gerar apk em mode de debug
-* wind-turbine/mobile$ npm bdebug
+* `wind-turbine/mobile$ npm bdebug`
 ## gerar apk em mode de release
-* wind-turbine/mobile$ npm brelease
+* `wind-turbine/mobile$ npm brelease`
 
