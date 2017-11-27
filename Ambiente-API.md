@@ -1,4 +1,4 @@
-# Ambiente API
+# Ambiente de desenvolvimento API
 
 Esta secção descreve os requisitos e tecnologias necessários para a implantação do ambiente de desenvolvimento da nossa API.
 
