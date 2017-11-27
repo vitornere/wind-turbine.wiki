@@ -4,7 +4,7 @@ Esta secção descreve os requisitos e tecnologias necessários para a implanta�
 
 ## Tecnologias necessárias.
 * [Node](https://nodejs.org/en/download/) Latest LTS Version: 8.9.1 (includes npm 5.5.1).
-*[Ionic 2](https://ionicframework.com/getting-started/) ou superior.
+* [Ionic 2](https://ionicframework.com/getting-started/) ou superior.
 
 ### Instalação de maquina virtual python mo Linux.
 1. `$ sudo apt-get install python3 python3-pip`
