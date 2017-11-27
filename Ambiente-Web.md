@@ -23,7 +23,7 @@ Pronto seu ambiente já esta pronto para o desenvolvimento.
 ### Instalação do docker
 1. Instalar a ultima versão estável do [Docker CE](https://docs.docker.com/engine/installation/linux/docker-ce/debian/), a instalação varia de acordo com o sistema Operacional, siga as instruções de acordo com o seu SO.
 
-Subir os contêineres gerados pelo _Docker Compose_.
+### Subir os contêineres gerados pelo _Docker Compose_.
 1. `$ cd /wind-turbine/web$`
 2. `wind-turbine/web$ docker build -t turbina .` Criar uma imagem do diretório atual.
 3. `wind-turbine/web$ docker run -p 8080:80 turbina ` Rodar o contêiner na porta 8080.
