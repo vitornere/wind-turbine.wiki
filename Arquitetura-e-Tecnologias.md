@@ -12,7 +12,7 @@ SPA (Single Page Application) é uma modelo de desenvolvimento de aplicações W
 
 ### REST
 
-REST consiste em princípios/regras/constraints que, quando seguidas, permitem a criação de um projeto com interfaces bem definidas. Desta forma, permitindo, por exemplo, que aplicações se comuniquem. [[2]](https://becode.com.br/o-que-e-api-rest-e-restful/)
+É um padrão arquitetura baseado no protocolo de comunicação de rede [HTTP](https://tools.ietf.org/html/rfc2616), possuindo como foco uma fácil, rápida e leve comunicação entre clientes e servidores na web, utiliza-se abstrações de objetos em formato [JSON](https://www.json.org) e os métodos definidos no protocolo HTTP ( POST, GET, PUT e DELETE) realizando assim facilmente a manipulação de objetos na rede.
 
 ### Diagrama de Pacotes
 
