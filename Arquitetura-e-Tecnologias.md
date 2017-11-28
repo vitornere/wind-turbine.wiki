@@ -2,9 +2,9 @@ Esta seção descreve a arquitetura e tecnologias da aplicação responsável pe
 
 Esta aplicação será disponibilizada na versão mobile para dispositivos android, e também em um website, sendo que o mesmo pode ser acessado através do domínio “aerogerador.unb”, porém este encontra-se disponível somente através de um HotSpot WI-FI na rede “aerogerador” com senha "aerogerador" que pode ser acessado próximo à bancada do Aerogerador, instalada no campus FGA da UnB. Com relação a versão mobile, esta pode ser baixada na Play Store (Em breve).
 
-A arquitetura se baseia em dois modelos arquiteturais amplamentes utilizados o REST e o SPA, esta arquitetura foi escolhida pelas vantagens com relação a troca de DAOs, algo bem importante em uma aplicação de acompanhamento de dados como esta.
+A arquitetura se baseia em dois modelos arquiteturais largamente utilizados o REST e o SPA, esta arquitetura foi escolhida pelas vantagens com relação a troca de informações, algo bem importante em uma aplicação de monitoramento de dados como esta.
 
-Sendo que o REST foi utilizado para realizar a comunicação dos dados entre as aplicações web e mobile com a API, e o SPA foi utilizado para a renderização das informações no browser do usuário.
+Sendo que o REST foi utilizado para realizar a comunicação dos dados entre os servidor e as aplicações web e mobile, e o SPA foi utilizado para a renderização das informações no browser do usuário.
    
 ### Single Page Aplication - SPA
 
