@@ -19,22 +19,23 @@ REST consiste em princípios/regras/constraints que, quando seguidas, permitem a
 ![](https://i.imgur.com/0DAAEp7.png)
 
 ### Tecnologias utilizadas
-* Angular
+* [Angular](https://angular.io)
 
 O angular é um framework JavaScript que simplifica a construção da interface de usuário, além do desenvolvimento de aplicações client-side diferenciadas, sejam elas para a web, mobile ou desktop. [[3]](https://www.devmedia.com.br/guia/mongodb-express-angular-e-node-js/34007)
 
-* Apache2
+* [Nginx](https://www.nginx.com/resources/wiki/)
+O Nginx é um servidor HTTP gratuito, de código aberto, conhecido por seu alto desempenho, estabilidade, conjunto de funcionalidades, configuração simples e baixo consumo de recursos.
 
-O apache é o servidor web open-source mais utilizado no mundo, foi utilizado para subir o website e a API
+O Nginx foi utilizado para subir o website e a API.
 
-* Ionic 
+* [Ionic](https://ionicframework.com)
 
 O Ionic é um framework open source para desenvolvimento de aplicativos móveis multiplataforma. Por meio da implementação do app utilizando tecnologias comumente utilizadas na construção do Front-end de soluções web: HTML, CSS e JavaScript. No entanto, como diferencial em relação ao framework que adota como base, o Apache Cordova, traz recursos que simplificam ainda mais o desenvolvimento e dão ao app um aspecto mais profissional.[[4]](https://www.devmedia.com.br/guia/ionic/38372)
 	
 
 Esses diferenciais estão relacionados ao conjunto de componentes visuais que pode-se utilizar para construção do front-end da solução, assim como ao fato do Ionic trazer consigo outra linguagem e framework para prover uma solução de mais alto nível em termos de código e, consequentemente, projeto, o TypeScript e o Angular. [[4]](https://www.devmedia.com.br/guia/ionic/38372)
 	
-* Python (Django Rest-Framework)
+* Python [Django Rest-Framework](http://www.django-rest-framework.org)
 
 Python é uma linguagem de propósito geral de alto nível, multi paradigma, suporta o paradigma orientado a objetos, imperativo, funcional e procedural. Possui tipagem dinâmica e uma de suas principais características é permitir a fácil leitura do código e exigir poucas linhas de código se comparado ao mesmo programa em outras linguagens. [[5]](http://www.ictea.com/cs/knowledgebase.php?action=displayarticle&id=8649&language=portuguese-pt)
 
@@ -42,17 +43,19 @@ A Django Rest Framework é uma biblioteca Django que viabiliza de forma simples 
 
 ### Configuração de Ambiente
 
-* Docker
+* [Docker](https://www.docker.com)
 
 Docker é uma plataforma Open Source escrito em Go, que é uma linguagem de programação de alto desempenho desenvolvida dentro do Google, possibilita o empacotamento de uma aplicação ou ambiente inteiro dentro de um container, e a partir desse momento o ambiente inteiro torna-se portável para qualquer outro Host que contenha o Docker instalado. [[7]](https://www.mundodocker.com.br/o-que-e-docker/)
 
 Isso reduz drasticamente o tempo de deploy de alguma infraestrutura ou até mesmo aplicação, pois não há necessidade de ajustes de ambiente para o correto funcionamento do serviço, o ambiente é sempre o mesmo, a configuração é feita uma vez e pode ser replicada quantas vezes quiser. [[7]](https://www.mundodocker.com.br/o-que-e-docker/)
 
-* Raspberry Pi
+* [Raspbian](https://www.raspbian.org)
+
+O Raspbian é um sistema operacional gratuito baseado no Debian otimizado para o hardware Raspberry Pi. Ele vem com mais de 35.000 pacotes, empacotados para fácil instalação e utilização no Raspberry Pi.
 
 ### Instalação do ambiente.
 
-No Raspberry Pi instalou-se o sistema operacional (inserir o SO), além dos container docker que possuem as configurações necessárias para possibilitar que tanto a API, quanto o website fiquem online.
+No Raspberry Pi instalou-se o sistema operacional [Raspbian](https://www.raspbian.org), além dos container docker que possuem as configurações necessárias para possibilitar que tanto a API, quanto o website fiquem online.
 
 ### Referências
 
