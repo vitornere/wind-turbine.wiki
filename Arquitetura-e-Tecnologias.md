@@ -98,6 +98,8 @@ Os métodos nesta classe são espelhados dos métodos da API, retornando um _obs
 
 ## Mobile
 O mobile utiliza a mesma arquitetura definida no web, diferenciando-se na existência de uma service a mais a `loadind-screen`, a qual possui a finalidade de gerar uma tela de carregamento enquanto o aplicativo não encontrar rede.
+
+No mobile as _services_ são chamadas providers
 ### Referências
 
 1. http://andremenegassi.com.br/blog/index.php/spa-single-page-application-e-restrestful-o-que-e/
