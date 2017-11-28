@@ -2,6 +2,7 @@
 
 ## API
 Com relação ao deploy da aplicação, foi configurado três imagens sendo elas:
+### Images
 * nginx:latest
 * postgres:latest
 * E consequentemente um `build .` da aplicação em si.
@@ -23,6 +24,9 @@ Copia-se os arquivos `package.json` e `package-lock.json` para o diretório raiz
 Após utiliza-se o comando `RUN $(npm bin)/ng build --prod` para gerar a _buid_ do _angular_ em modo de produção na pasta ng-app.
 
 ### Etapa 2
+### Images
+* node:8.1.4-alpine as builder
+* nginx:1.13.3-alpine
 Na etapa dois configuramos o _nginx_ para servir as páginas do angular.
 Utiliza-se a imagem _nginx:1.13.3-alpine_ e copia-se as configurações definidas em [default.conf](https://github.com/vitornere/wind-turbine/blob/devel/web/nginx/default.conf) para dentro da pasta /etc/nginx/conf.d/ do contêiner, remove-se a configuração default do _nginx_ `RUN rm -rf /usr/share/nginx/html/*` e movemos os arquivos gerados na etapa anterior para a pasta de exibição do nginx 'COPY --from=builder /ng-app/dist /usr/share/nginx/html
 ' e utiliza-se o comando `CMD ["nginx", "-g", "daemon off;"]` para exibir as informações no terminal
