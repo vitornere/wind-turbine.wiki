@@ -74,7 +74,7 @@ No caso foi criado três métodos todos com o mapeados com o método 'Get' do RE
 * `getTurbineDataByYear` : Este método recebe dois anos como parâmetro, além do dado selecionado e retorna a média anual referente a cada ano ao longo dos meses nestes anos.
 
 ## Web
-como descrito na secção 
+como descrito na secção ## API
 ### Referências
 
 1. http://andremenegassi.com.br/blog/index.php/spa-single-page-application-e-restrestful-o-que-e/
