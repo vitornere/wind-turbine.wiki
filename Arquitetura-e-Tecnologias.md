@@ -76,12 +76,16 @@ No caso foi criado três métodos todos com o mapeados com o método 'Get' do RE
 ## Web
 Como descrito na secção [API](https://github.com/vitornere/wind-turbine/wiki/Arquitetura-e-Tecnologias#api) criou-se uma classe turbine data a qual refere-se ao modelo de dados do banco, a `TurbineDataModel` além de outra classe referente ao componente que renderiza os dados em tempo real, a `RealTimeTurbineModel`.]
 
+### Componentes
 Vale ressaltar que SPA não é MVC eo Angular é uma arquitetura orientada a componentes, ou seja cada componente deve ser independente e 'completo' de domo a ser facilmente subsistido se necessário. Deste modo para cada funcionalidade foi criado um componente associado, sendo eles:
 * `turbine-data.component` : responsável pela renderização em tempo real dos dados.
 * `chart.component` : responsável pela renderização do gráfico que exibe os dados em tempo real.
 * `historic.component` : responsável por gerar o histórico dos dados de acordo com as datas inseridas, além dos dados especificados.
 * `graphic.component.ts` : responsável por gerar um gráfico comparativo referente a dois anos, os quais são inseridos pelo usuário.
 
+### Services
+Para realizar a comunicação entre a _API_ e os componentes o _Angular_ utiliza o conceito de _service_ e o padrão de injeção de dependência, deste modo criou-se a seguinte service, a qual é injetada em cada componente que necessita realizar a comunicação com o Servidor: 
+* turbine-data.service.ts : Mantém as funções necessárias para realizar a comunicação com o Servidor.
 
 
 ### Referências
