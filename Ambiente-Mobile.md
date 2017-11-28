@@ -16,10 +16,16 @@ Pronto seu sistema já esta pronto para o desenvolvimento.
 # Comandos uteis já configurados.
 ## Rodar aplicativo direto pelo celular com depuração pelo terminal.
 * `wind-turbine/mobile$ npm runAdroid`
+Execulta o comando `ionic cordova run android -lc --prod`
+
 ## Rodar o aplicativo no navegador
 * `wind-turbine/mobile$ npm start`
+ Execulta o comando `ionic serve -l`
+
 ## gerar apk em mode de debug
 * `wind-turbine/mobile$ npm bdebug`
+ Execulta o comando `ionic cordova build android --prod`
+
 ## gerar apk em mode de release
 * `wind-turbine/mobile$ npm brelease`
-
+ Execulta o comando `ionic cordova build android --prod --release`
