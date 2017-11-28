@@ -14,10 +14,6 @@ SPA (Single Page Application) é uma modelo de desenvolvimento de aplicações W
 
 É um padrão arquitetura baseado no protocolo de comunicação de rede [HTTP](https://tools.ietf.org/html/rfc2616), possuindo como foco uma fácil, rápida e leve comunicação entre clientes e servidores na web, utiliza-se abstrações de objetos em formato [JSON](https://www.json.org) e os métodos definidos no protocolo HTTP ( POST, GET, PUT e DELETE) realizando assim facilmente a manipulação de objetos na rede.
 
-### Diagrama de Pacotes
-
-![](https://i.imgur.com/0DAAEp7.png)
-
 ### Tecnologias utilizadas
 * [Angular](https://angular.io)
 
@@ -56,6 +52,11 @@ O Raspbian é um sistema operacional gratuito baseado no Debian otimizado para o
 ### Instalação do ambiente.
 
 No Raspberry Pi instalou-se o sistema operacional [Raspbian](https://www.raspbian.org), além dos container docker que possuem as configurações necessárias para possibilitar que tanto a API, quanto o website fiquem online.
+
+# Arquitetura do projeto
+## Diagrama de Pacotes
+
+![](https://i.imgur.com/0DAAEp7.png)
 
 ### Referências
 
