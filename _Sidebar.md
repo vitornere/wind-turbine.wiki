@@ -31,7 +31,6 @@
 
 * [Angular](https://angular.io/)
 * [Ionic](https://ionicframework.com/)
-* [Apache](https://httpd.apache.org/)
 * [Django Rest-Framework](http://www.django-rest-framework.org/)
 * [Python](https://www.python.org/)
 * [Docker](https://www.docker.com/)
