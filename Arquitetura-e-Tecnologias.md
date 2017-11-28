@@ -1,3 +1,4 @@
+# Definições e tecnologias
 Esta seção descreve a arquitetura e tecnologias da aplicação responsável pelo monitoramento do aerogerador de eixo vertical desenvolvido pelos alunos de Projeto Integrador 2 da Universidade de Brasília.
 
 Esta aplicação será disponibilizada na versão mobile para dispositivos android, e também em um website, sendo que o mesmo pode ser acessado através do domínio “aerogerador.unb”, porém este encontra-se disponível somente através de um HotSpot WI-FI na rede “aerogerador” com senha "aerogerador" que pode ser acessado próximo à bancada do Aerogerador, instalada no campus FGA da UnB. Com relação a versão mobile, esta pode ser baixada na Play Store (Em breve).
@@ -6,15 +7,15 @@ A arquitetura se baseia em dois modelos arquiteturais largamente utilizados o RE
 
 Sendo que o REST foi utilizado para realizar a comunicação dos dados entre os servidor e as aplicações web e mobile, e o SPA foi utilizado para a renderização das informações no browser do usuário.
    
-### Single Page Aplication - SPA
+## Single Page Aplication - SPA
 
 SPA (Single Page Application) é uma modelo de desenvolvimento de aplicações Web e Mobile, trazendo como principal característica menos codificação no server-side e mais no client-side, dessa forma a aplicação estará contida toda ou quase toda no cliente (dentro do navegador Web). Pode-se dizer que é praticamente uma aplicação Desktop rodando sob o navegador. [[1]](http://andremenegassi.com.br/blog/index.php/spa-single-page-application-e-restrestful-o-que-e/)
 
-### REST
+## REST
 
 É um padrão arquitetura baseado no protocolo de comunicação de rede [HTTP](https://tools.ietf.org/html/rfc2616), possuindo como foco uma fácil, rápida e leve comunicação entre clientes e servidores na web, utiliza-se abstrações de objetos em formato [JSON](https://www.json.org) e os métodos definidos no protocolo HTTP ( POST, GET, PUT e DELETE) realizando assim facilmente a manipulação de objetos na rede.
 
-### Tecnologias utilizadas
+## Tecnologias utilizadas
 * [Angular](https://angular.io)
 
 O angular é um framework JavaScript que simplifica a construção da interface de usuário, além do desenvolvimento de aplicações client-side diferenciadas, sejam elas para a web, mobile ou desktop. [[3]](https://www.devmedia.com.br/guia/mongodb-express-angular-e-node-js/34007)
@@ -49,7 +50,7 @@ Isso reduz drasticamente o tempo de deploy de alguma infraestrutura ou até mesm
 
 O Raspbian é um sistema operacional gratuito baseado no Debian otimizado para o hardware Raspberry Pi. Ele vem com mais de 35.000 pacotes, empacotados para fácil instalação e utilização no Raspberry Pi.
 
-### Instalação do ambiente.
+## Instalação do ambiente.
 
 No Raspberry Pi instalou-se o sistema operacional [Raspbian](https://www.raspbian.org), além dos container docker que possuem as configurações necessárias para possibilitar que tanto a API, quanto o website fiquem online.
 
