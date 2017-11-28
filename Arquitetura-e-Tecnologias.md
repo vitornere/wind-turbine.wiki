@@ -59,6 +59,19 @@ No Raspberry Pi instalou-se o sistema operacional [Raspbian](https://www.raspbia
 
 ![](https://i.imgur.com/0DAAEp7.png)
 
+## Modelo de dados
+Esta secção descreve a classe de modelo, a qual foi utilizada pra representar os dados coletados pelos sensores, assim optou-se pela definição de uma unica classe que foi espelhada nos três módulos existentes no projeto, sendo que nos clientes também foi criada outra classe a qual possui a finalidade de facilitar a renderização de um dado em tempo real.
+
+# Incluir diagrama de classe aqui 
+
+## API
+A api tem basicamente a função de salvar os dados no banco de dados e envia-los, já tratados de acordo com os critérios inserido, quando requisitado por um dos clientes. Deste modo o maior esforço foi na _View_ do _Django_ o qual recebe esta requisição e utiliza os _QuerySet_ do _Django_ para fazer a busca de acordo com os parâmetros fornecidos.
+
+No caso foi criado três métodos todos com o mapeados com o método 'Get' do REST:
+* getLastTurbineData : Este método é bem simples, sendo e tem a função de buscar os últimos valores coletado referentes aos dados salvo. 
+* getTurbineDataByCompleteDate
+* getTurbineDataByYear
+
 ### Referências
 
 1. http://andremenegassi.com.br/blog/index.php/spa-single-page-application-e-restrestful-o-que-e/
