@@ -27,7 +27,7 @@
 * [Ambiente Web](https://github.com/vitornere/wind-turbine/wiki/Ambiente-Web)
 * [Deploys](https://github.com/vitornere/wind-turbine/wiki/Deploys)
 
-### Ferramentas de Desenvolvimento
+### Tecnologias utilizadas
 
 * [Angular](https://angular.io/)
 * [Ionic](https://ionicframework.com/)
@@ -35,3 +35,4 @@
 * [Django Rest-Framework](http://www.django-rest-framework.org/)
 * [Python](https://www.python.org/)
 * [Docker](https://www.docker.com/)
+* [Nginx](https://www.nginx.com/resources/wiki/)
