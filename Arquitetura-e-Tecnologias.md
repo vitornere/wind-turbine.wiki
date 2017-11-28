@@ -96,6 +96,8 @@ Os métodos nesta classe são espelhados dos métodos da API, retornando um _obs
 * `getTurbineDataByCompleteDate(period: String, selected_values: Array<any>, firstDate: Date, secondDate: Date): Observable<[TurbineDataModel]>` : retorna uma lista de TurbineDataModel.
 * `getTurbineDataByYear(start_year: String, finish_year: String, selected_value:String): Observable<any>` : retorna um json com as médias do ano inicial `start_year` e do ano final `finish_year`.
 
+## Mobile
+O mobile utiliza a mesma arquitetura definida no web, diferenciando-se na existência de uma service a mais a `loadind-screen`, a qual possui a finalidade de gerar uma tela de carregamento enquanto o aplicativo não encontrar rede.
 ### Referências
 
 1. http://andremenegassi.com.br/blog/index.php/spa-single-page-application-e-restrestful-o-que-e/
