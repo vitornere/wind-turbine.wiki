@@ -7,7 +7,7 @@
 * [Requisitos](https://github.com/vitornere/wind-turbine/wiki/Requisitos)
 * [Manual do Usuário](https://github.com/vitornere/wind-turbine/wiki/Manual-do-Usu%C3%A1rio)
 
-### Arquitetura e Tecnolgias
+### Arquitetura
 * [Tecnologias](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#1-tecnologias)
 * [Instalação do Ambiente](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#2-instala%C3%A7%C3%A3o-do-ambiente)
 * [Representação da Arquitetura](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#3-representa%C3%A7%C3%A3o-da-arquitetura)
