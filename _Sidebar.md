@@ -12,7 +12,7 @@
 * [Tecnologias Utilizadas]()
 * [Arquitetura]()
 * [Diagrama de Pacotes]()
-* [Diagrama de Sequência]()
+* [Diagrama de Sequência](https://github.com/vitornere/wind-turbine/wiki/Diagrama-de-Sequ%C3%AAncia)
 * [Diagrama de Domínio]()
 * [Algo mais?]()
 ### Implementação
