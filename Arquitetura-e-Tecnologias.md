@@ -59,6 +59,23 @@ No Raspberry Pi instalou-se o sistema operacional [Raspbian](https://www.raspbia
 
 ![](https://i.imgur.com/0DAAEp7.png)
 
+## Diagrama de Sequência
+
+### Histórico de dados
+
+![](https://i.imgur.com/75wPeLt.png)
+[Clique para ampliar](https://i.imgur.com/75wPeLt.png)
+
+### Dados em tempo real
+
+![](https://i.imgur.com/FiXty5h.png)
+[Clique para ampliar](https://i.imgur.com/FiXty5h.png)
+
+### Comparativo de anos
+
+![](https://i.imgur.com/uY53jMF.png)
+[Clique para ampliar](https://i.imgur.com/uY53jMF.png)
+
 ## Modelo de dados
 Esta secção descreve a classe de modelo, a qual foi utilizada pra representar os dados coletados pelos sensores, assim optou-se pela definição de uma unica classe que foi espelhada nos três módulos existentes no projeto, sendo que nos clientes também foi criada outra classe a qual possui a finalidade de facilitar a renderização de um dado em tempo real.
 
