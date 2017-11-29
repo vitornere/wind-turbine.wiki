@@ -83,8 +83,8 @@ Esta secção descreve a classe de modelo, a qual foi utilizada pra representar 
 
 # Incluir diagrama de classe aqui 
 
-# Descrição dos pacotes.
-## API
+# 4. Descrição dos pacotes.
+## 4.1 API
 A api tem basicamente a função de salvar os dados no banco de dados e envia-los, já tratados de acordo com os critérios inserido, quando requisitado por um dos clientes. Deste modo o maior esforço foi na _View_ do _Django_ o qual recebe esta requisição e utiliza os _QuerySet_ do _Django_ para fazer a busca de acordo com os parâmetros fornecidos.
 
 No caso foi criado três métodos todos com o mapeados com o método 'Get' do REST:
@@ -93,20 +93,20 @@ No caso foi criado três métodos todos com o mapeados com o método 'Get' do RE
 
 * `getTurbineDataByYear` : Este método recebe dois anos como parâmetro, além do dado selecionado e retorna a média anual referente a cada ano ao longo dos meses nestes anos.
 
-## Web
-### Models
+## 4.2 Web
+### 4.2.1 Models
 Como descrito na secção [API](https://github.com/vitornere/wind-turbine/wiki/Arquitetura-e-Tecnologias#api) criou-se uma classe turbine data a qual refere-se ao modelo de dados do banco, a `TurbineDataModel` além de outra classe referente ao componente que renderiza os dados em tempo real, a `RealTimeTurbineModel`.]
  * `TurbineDataModel`
  * `RealTimeTurbineModel`
 
-### Componentes
+### 4.2.2 Componentes
 Vale ressaltar que SPA não é MVC eo Angular é uma arquitetura orientada a componentes, ou seja cada componente deve ser independente e 'completo' de domo a ser facilmente subsistido se necessário. Deste modo para cada funcionalidade foi criado um componente associado, sendo eles:
 * `turbine-data.component` : responsável pela renderização em tempo real dos dados.
 * `chart.component` : responsável pela renderização do gráfico que exibe os dados em tempo real.
 * `historic.component` : responsável por gerar o histórico dos dados de acordo com as datas inseridas, além dos dados especificados.
 * `graphic.component.ts` : responsável por gerar um gráfico comparativo referente a dois anos, os quais são inseridos pelo usuário.
 
-### Services
+### 4.2.3 Services
 Para realizar a comunicação entre a _API_ e os componentes o _Angular_ utiliza o conceito de _service_ e o padrão de injeção de dependência, deste modo criou-se a seguinte service, a qual é injetada em cada componente que necessita realizar a comunicação com o Servidor: 
 * turbine-data.service.ts : Mantém as funções necessárias para realizar a comunicação com o Servidor.
 
@@ -116,7 +116,7 @@ Os métodos nesta classe são espelhados dos métodos da API, retornando um _obs
 * `getTurbineDataByCompleteDate(period: String, selected_values: Array<any>, firstDate: Date, secondDate: Date): Observable<[TurbineDataModel]>` : retorna uma lista de TurbineDataModel.
 * `getTurbineDataByYear(start_year: String, finish_year: String, selected_value:String): Observable<any>` : retorna um json com as médias do ano inicial `start_year` e do ano final `finish_year`.
 
-## Mobile
+## 4.4 Mobile
 O mobile utiliza a mesma arquitetura definida no web, diferenciando-se na existência de uma service a mais a `loadind-screen`, a qual possui a finalidade de gerar uma tela de carregamento enquanto o aplicativo não encontrar rede.
 
 No mobile as _services_ são chamadas providers
