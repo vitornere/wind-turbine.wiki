@@ -57,6 +57,9 @@ Sendo que o REST foi utilizado para realizar a comunicação dos dados entre os 
 # 4. Restrições e Metas Arquiteturais
 # 5. Visão Lógica
 ## 5.1 Diagrama de Classes
+
+ A classe de modelo, a qual foi utilizada pra representar os dados coletados pelos sensores, assim optou-se pela definição de uma única classe que foi espelhada nos três módulos existentes no projeto, sendo que nos clientes também foi criada outra classe a qual possui a finalidade de facilitar a renderização de um dado em tempo real.
+
 ## 5.2 Diagrama de Pacotes
 
 ![](https://i.imgur.com/0DAAEp7.png)
@@ -118,10 +121,6 @@ No mobile as _services_ são chamadas providers
 [Clique para ampliar](https://i.imgur.com/uY53jMF.png)
 
 ## 5.4 Diagrama de Domínio
-
-## 5.5 Diagrama de Classe
-
- A classe de modelo, a qual foi utilizada pra representar os dados coletados pelos sensores, assim optou-se pela definição de uma única classe que foi espelhada nos três módulos existentes no projeto, sendo que nos clientes também foi criada outra classe a qual possui a finalidade de facilitar a renderização de um dado em tempo real.
 
 # Referências
 
