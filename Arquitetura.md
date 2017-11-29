@@ -13,16 +13,18 @@ Esse modelo foi adotado devido a sua vantagem de experiência do usuário e perf
 
 É uma arquitetura baseado no protocolo de comunicação de rede [HTTP](https://tools.ietf.org/html/rfc2616), possuindo como foco uma fácil, rápida e leve comunicação entre clientes e servidores na web, utiliza-se abstrações de objetos em formato [JSON](https://www.json.org) e os métodos definidos no protocolo HTTP ( POST, GET, PUT e DELETE) realizando assim facilmente a manipulação de objetos na rede.
 
-Esse arquitetura foi adotada devido seu simplicidade de compartilhamento de dados e por utilizar o formato JSON para abstração de objetos, um formato que vem sendo cada vez mais utilizado.
+Esse arquitetura foi adotada devido seu simplicidade de compartilhamento de dados, por meio de uma estrutura padronizada de texto, e por utilizar o formato JSON para abstração de objetos, um formato que vem sendo cada vez mais utilizado.
 
 ## 1.4 Angular
 
 O [angular](https://angular.io) é um framework JavaScript que simplifica a construção da interface de usuário, além do desenvolvimento de aplicações client-side diferenciadas, sejam elas para a web, mobile ou desktop. [[3]](https://www.devmedia.com.br/guia/mongodb-express-angular-e-node-js/34007)
 
+Esse framework foi adotado devido por ele ser SPA e por ser uma plataforma open-source, padronizada e mantida pelo Google.
+
 ## 1.5 Nginx
 O [Nginx](https://www.nginx.com/resources/wiki/) é um servidor HTTP gratuito, de código aberto, conhecido por seu alto desempenho, estabilidade, conjunto de funcionalidades, configuração simples e baixo consumo de recursos.
 
-O Nginx foi utilizado para subir o website e a API.
+O Nginx foi utilizado para subir o website e a API, por possuir uma boa compatibilidade com sistemas SPA.
 
 ## 1.6 Ionic
 
@@ -30,12 +32,14 @@ O [Ionic](https://ionicframework.com) é um framework open source para desenvolv
 	
 
 Esses diferenciais estão relacionados ao conjunto de componentes visuais que pode-se utilizar para construção do front-end da solução, assim como ao fato do Ionic trazer consigo outra linguagem e framework para prover uma solução de mais alto nível em termos de código e, consequentemente, projeto, o TypeScript e o Angular. [[4]](https://www.devmedia.com.br/guia/ionic/38372)
+
+Portanto, o ionic foi usado por utilizar o angular como core para o desenvolvimento mobile, utiliza muito das suas práticas, dessa maneira uma vez que você tem conhecimento sobre o angular e usa ionic, há um aumenta na produtividade para desenvolvimento mobile. Além disso ele possibilita o desenvolvimento de aplicativos para diversos sistemas operacionais, utilizando o mesmo código.
 	
 ## 1.7 Python Django Rest-Framework
 
 [Python](https://www.python.org/) é uma linguagem de propósito geral de alto nível, multi paradigma, suporta o paradigma orientado a objetos, imperativo, funcional e procedural. Possui tipagem dinâmica e uma de suas principais características é permitir a fácil leitura do código e exigir poucas linhas de código se comparado ao mesmo programa em outras linguagens. [[5]](http://www.ictea.com/cs/knowledgebase.php?action=displayarticle&id=8649&language=portuguese-pt)
 
-A [Django Rest Framework](http://www.django-rest-framework.org) é uma biblioteca Django que viabiliza de forma simples a criação de API REST em projetos django proporcionando maior produtividade na criação das API. A API trata-se de um conjunto de rotinas e padrões estabelecidos e documentados por uma aplicação A, para que outras aplicações consigam utilizar as funcionalidades desta aplicação A, sem precisar conhecer detalhes da implementação do software. Em outras palavras, a comunicação entre aplicações e entre os usuários. [[6]](https://medium.com/grupy-rn/criando-api-rest-com-django-rest-framework-1-10-e77208f7e5b9)
+O [Django Rest Framework](http://www.django-rest-framework.org) é uma biblioteca Django que viabiliza de forma simples a criação de API REST em projetos django proporcionando maior produtividade na criação das API. A API trata-se de um conjunto de rotinas e padrões estabelecidos e documentados por uma aplicação A, para que outras aplicações consigam utilizar as funcionalidades desta aplicação A, sem precisar conhecer detalhes da implementação do software. Em outras palavras, a comunicação entre aplicações e entre os usuários. [[6]](https://medium.com/grupy-rn/criando-api-rest-com-django-rest-framework-1-10-e77208f7e5b9)
 
 ## 1.8 Docker
 
