@@ -7,9 +7,14 @@ Esta aplicação será disponibilizada na versão mobile para dispositivos andro
 
 SPA (Single Page Application) é uma modelo de desenvolvimento de aplicações Web e Mobile, trazendo como principal característica menos codificação no server-side e mais no client-side, dessa forma a aplicação estará contida toda ou quase toda no cliente (dentro do navegador Web). Pode-se dizer que é praticamente uma aplicação Desktop rodando sob o navegador. [[1]](http://andremenegassi.com.br/blog/index.php/spa-single-page-application-e-restrestful-o-que-e/)
 
+Esse modelo foi adotado devido a sua vantagem de experiência do usuário e performance, como este trabalho explora uma funcionalidade que se atualiza em tempo real, o SPA é ideal devido a apenas atualizar os valores que sofrerão mudanças recorrentes, evitando que seja perceptível o refresh da tela.
+
 ## 1.3 REST
 
-É um padrão arquitetura baseado no protocolo de comunicação de rede [HTTP](https://tools.ietf.org/html/rfc2616), possuindo como foco uma fácil, rápida e leve comunicação entre clientes e servidores na web, utiliza-se abstrações de objetos em formato [JSON](https://www.json.org) e os métodos definidos no protocolo HTTP ( POST, GET, PUT e DELETE) realizando assim facilmente a manipulação de objetos na rede.
+É uma arquitetura baseado no protocolo de comunicação de rede [HTTP](https://tools.ietf.org/html/rfc2616), possuindo como foco uma fácil, rápida e leve comunicação entre clientes e servidores na web, utiliza-se abstrações de objetos em formato [JSON](https://www.json.org) e os métodos definidos no protocolo HTTP ( POST, GET, PUT e DELETE) realizando assim facilmente a manipulação de objetos na rede.
+
+Esse arquitetura foi adotada devido seu simplicidade de compartilhamento de dados e por utilizar o formato JSON para abstração de objetos, um formato que vem sendo cada vez mais utilizado.
+
 ## 1.4 Angular
 
 O [angular](https://angular.io) é um framework JavaScript que simplifica a construção da interface de usuário, além do desenvolvimento de aplicações client-side diferenciadas, sejam elas para a web, mobile ou desktop. [[3]](https://www.devmedia.com.br/guia/mongodb-express-angular-e-node-js/34007)
