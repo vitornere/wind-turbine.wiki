@@ -83,6 +83,7 @@ Esta secção descreve a classe de modelo, a qual foi utilizada pra representar 
 
 # Incluir diagrama de classe aqui 
 
+# Descrição dos pacotes.
 ## API
 A api tem basicamente a função de salvar os dados no banco de dados e envia-los, já tratados de acordo com os critérios inserido, quando requisitado por um dos clientes. Deste modo o maior esforço foi na _View_ do _Django_ o qual recebe esta requisição e utiliza os _QuerySet_ do _Django_ para fazer a busca de acordo com os parâmetros fornecidos.
 
