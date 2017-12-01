@@ -5,6 +5,8 @@
 * Para usar o aplicativo da bancada online disponível para **Android** é necessário realizar seu download por meio do **PlayStore**.
 * Após a instalação, é necessário que se realize a conexão a rede do aerogerador, portanto a aplicação só funciona localmente, até onde a rede alcançar. O **nome da rede** é **aerogerador** e a **senha** é **aerogerador**.
 
+![](https://i.imgur.com/FHK9mvW.png)
+
 * Após efetuar a conexão, ao abrir o aplicativo, as informações são carregadas automaticamente.
 
 **Observação:** Se a conexão não for estabelecida, a seguinte tela ira aparecer no aplicativo.
@@ -13,8 +15,22 @@
 
 ### 2. Como visualizar os dados do aerogerador em tempo real?
 
+* Ao abrir a aplicação, estando conectado a rede aerogerador, os dados são apresentados automaticamente. Como pode ser visualizado na imagem abaixo:
 
 ### 3. Como fazer download de dados do aerogerador em determinado período de tempo?
+
+* Na tela inicial do aplicativo, pode-se visualizar um menu inferior com 3 itens. Ao clicar no item histórico entra-se no funcionalidade.
+
+* Seleciona-se as informações desejadas:
+
+* Seleciona-se o período inicial:
+
+* Seleciona-se o Período final:
+
+*
+
+* Pressiona-se o botão de download
+
 ### 4. Como comparar dois anos diferentes referente a um dado específico?
 
 ## Web
