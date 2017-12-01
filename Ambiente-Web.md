@@ -9,12 +9,12 @@ Esta secção descreve os requisitos e tecnologias necessários para a implanta�
 
 ### Instalação do Angular
 0. Instale a versão LTS do [Node](https://nodejs.org/en/download/) Latest LTS Version: 8.9.1 (includes npm 5.5.1).
-1. `$ cd /wind-turbine/mobile`
-2. `wind-turbine/mobile$ npm install`
+1. `$ cd /wind-turbine/web`
+2. `wind-turbine/web$ npm install`
 
 Pronto seu ambiente já esta pronto para o desenvolvimento.
 
-# Comandos uteis já configurados.
+# Comandos uteis já configurados
 ## Rodar o servidor.
 * `wind-turbine/web$ npm start`
 ## gerar build
