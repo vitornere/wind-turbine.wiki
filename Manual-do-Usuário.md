@@ -17,21 +17,15 @@
 
 * Ao abrir a aplicação, estando conectado a rede aerogerador, os dados são apresentados automaticamente. Como pode ser visualizado na imagem abaixo:
 
-### 3. Como fazer download de dados do aerogerador em determinado período de tempo?
+### 3. Como comparar dois anos diferentes referente a um dado específico?
 
-* Na tela inicial do aplicativo, pode-se visualizar um menu inferior com 3 itens. Ao clicar no item histórico entra-se no funcionalidade.
+* A tela inicial da aplicação, onde apresenta-se os dados em tempo real, ao clicar em um dado, a seguinte tela aparece.
 
-* Seleciona-se as informações desejadas:
+* Nessa tela seleciona-se 2 períodos (anos).
 
-* Seleciona-se o período inicial:
+* Clica-se em gerar gráfico.
 
-* Seleciona-se o Período final:
-
-*
-
-* Pressiona-se o botão de download
-
-### 4. Como comparar dois anos diferentes referente a um dado específico?
+* O gráfico comparativo é gerado e os dados de menor e valor valores do ano (classificado por mês) é informado.
 
 ## Web
 
@@ -42,4 +36,19 @@
 * Após realizar a conexão, no browser deve-se digitar **aerogerador.com.br** para acessar a aplicação.
 
 ### 2. Como visualizar os dados do aerogerador em tempo real?
-### 4. Como fazer download de dados do aerogerador em determinado período de tempo?
+
+* Após efetuar a conexão, ao abrir o aplicativo no browser, as informações são carregadas automaticamente.
+
+### 3. Como fazer download de dados do aerogerador em determinado período de tempo?
+
+* Na tela inicial do aplicativo, pode-se visualizar canto superior direito com 3 ícones. Ao clicar no ícone histórico entra-se no funcionalidade.
+
+* Seleciona-se as informações desejadas:
+
+* Seleciona-se o período inicial:
+
+* Seleciona-se o Período final:
+
+* Seleciona-se o botão %%%%. Uma tabela com as informações é gerado e o botão de download aparece.
+
+* Pressiona-se o botão de download. Download é realizado.
