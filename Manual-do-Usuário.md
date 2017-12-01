@@ -15,7 +15,7 @@
 
 ### 2. Como visualizar os dados do aerogerador em tempo real?
 
-* Ao abrir a aplicação, estando conectado a rede aerogerador, os dados são apresentados automaticamente. Como pode ser visualizado na imagem abaixo:
+* Ao abrir a aplicação pelo endereço aerogerador.fga, estando conectado a rede aerogerador, os dados são apresentados automaticamente. Como pode ser visualizado na imagem abaixo:
 
 ### 3. Como comparar dois anos diferentes referente a um dado específico?
 
