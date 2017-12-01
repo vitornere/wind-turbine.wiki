@@ -16,7 +16,7 @@ Pronto seu ambiente já esta pronto para o desenvolvimento.
 
 # Comandos uteis já configurados.
 ## Rodar o servidor.
-* `wind-turbine/mobile$ npm start`
+* `wind-turbine/web$ npm start`
 ## gerar build
 * `npm build`
 
