@@ -9,6 +9,8 @@
 
 Observação: Se a conexão não for estabelecida, a seguinte tela ira aparecer no aplicativo.
 
+![](https://i.imgur.com/FjQFr0K.png)
+
 ### 2. Como visualizar os dados do aerogerador em tempo real?
 
 
