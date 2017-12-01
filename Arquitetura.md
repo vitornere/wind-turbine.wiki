@@ -80,6 +80,9 @@ Prover uma arquitetura de sistemas para comunicação de dados entre suas partes
 
  A classe de modelo, a qual foi utilizada pra representar os dados coletados pelos sensores, assim optou-se pela definição de uma única classe que foi espelhada nos três módulos existentes no projeto, sendo que nos clientes também foi criada outra classe a qual possui a finalidade de facilitar a renderização de um dado em tempo real.
 
+![](https://imgur.com/a/oNChj)
+[Clique para ampliar](https://imgur.com/a/oNChj)
+
 ## 5.2 Diagrama de Pacotes
 
 ![](https://i.imgur.com/0DAAEp7.png)
