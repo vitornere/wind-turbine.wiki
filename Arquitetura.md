@@ -57,13 +57,24 @@ No Raspberry Pi instalou-se o sistema operacional [Raspbian](https://www.raspbia
 
 # 3. Representação da Arquitetura
 
-
 A arquitetura se baseia em dois modelos arquiteturais largamente utilizados o REST e o SPA, esta arquitetura foi escolhida pelas vantagens com relação a troca de informações, algo bem importante em uma aplicação de monitoramento de dados como esta.
 
 Sendo que o REST foi utilizado para realizar a comunicação dos dados entre os servidor e as aplicações web e mobile, e o SPA foi utilizado para a renderização das informações no browser do usuário.
 
 
 # 4. Restrições e Metas Arquiteturais
+## 4.1 Restrições
+| Restrição         | Descrição                                                                                                                                                                                                                                                 |
+|-------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Client-Server     | O servidor espera pelas requisições do cliente, executa estas requests e devolve uma resposta                                                                                                                                                             |
+| Stateless         | Um mesmo cliente pode mandar várias requisições para o servidor, porém, cada uma delas devem ser independentes, ou seja, toda requisição deve conter todas as informações necessárias para que o servidor consiga entendê-la e processá-la adequatamente. |
+| Cacheable         | Como muitos clientes acessam um mesmo servidor, e muitas vezes requisitando os mesmos recursos, é necessário que estas respostas possam ser cacheadas, evitando processamento desnecessário e aumentando significativamente a performance.                |
+| Uniform Interface | Regras para deixar um componente o mais genérico possível, o tornando muito mais fácil de ser refatorado e melhorado.                                                                                                                                     |
+| Layered System    | A sua aplicação deve ser composta por camadas, e estas camadas devem ser fáceis de alterar, tanto para adicionar mais camadas, quanto para removê-las.                                                                                                    |
+
+## 4.2 Metas
+Prover uma arquitetura de sistemas para comunicação de dados entre suas partes que atenda à solução proposta e seja o mais flexível possível de forma a permitir a evolução do sistema.
+
 # 5. Visão Lógica
 ## 5.1 Diagrama de Classes
 
