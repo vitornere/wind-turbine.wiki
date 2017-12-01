@@ -131,15 +131,21 @@ No mobile as _services_ são chamadas providers
 
 ### Histórico de dados
 
+Disponibilizado para web.
+
 ![](https://i.imgur.com/75wPeLt.png)
 [Clique para ampliar](https://i.imgur.com/75wPeLt.png)
 
 ### Dados em tempo real
 
+Disponibilizado para mobile e web.
+
 ![](https://i.imgur.com/FiXty5h.png)
 [Clique para ampliar](https://i.imgur.com/FiXty5h.png)
 
 ### Comparativo de anos
+
+Disponibilizado apenas para mobile.
 
 ![](https://i.imgur.com/uY53jMF.png)
 [Clique para ampliar](https://i.imgur.com/uY53jMF.png)
