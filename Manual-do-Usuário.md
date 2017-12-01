@@ -5,7 +5,7 @@
 * Para usar o aplicativo da bancada online disponível para **Android** é necessário realizar seu download por meio do **PlayStore**.
 * Após a instalação, é necessário que se realize a conexão a rede do aerogerador, portanto a aplicação só funciona localmente, até onde a rede alcançar. O **nome da rede** é **aerogerador** e a **senha** é **aerogerador**.
 
-![](https://i.imgur.com/FHK9mvW.png)
+![](https://i.imgur.com/XatGBDv.png)
 
 * Após efetuar a conexão, ao abrir o aplicativo, as informações são carregadas automaticamente.
 
