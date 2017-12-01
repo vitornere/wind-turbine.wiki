@@ -9,6 +9,8 @@
 
 * Após efetuar a conexão, ao abrir o aplicativo, as informações são carregadas automaticamente.
 
+![](https://i.imgur.com/zLYOMOE.png)
+
 **Observação:** Se a conexão não for estabelecida, a seguinte tela ira aparecer no aplicativo.
 
 ![](https://i.imgur.com/FjQFr0K.png)
