@@ -144,8 +144,6 @@ No mobile as _services_ são chamadas providers
 ![](https://i.imgur.com/uY53jMF.png)
 [Clique para ampliar](https://i.imgur.com/uY53jMF.png)
 
-## 5.4 Diagrama de Domínio
-
 # Referências
 
 1. http://andremenegassi.com.br/blog/index.php/spa-single-page-application-e-restrestful-o-que-e/
