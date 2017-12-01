@@ -153,3 +153,4 @@ No mobile as _services_ são chamadas providers
 1. http://www.ictea.com/cs/knowledgebase.php?action=displayarticle&id=8649&language=portuguese-pt
 1. https://medium.com/grupy-rn/criando-api-rest-com-django-rest-framework-1-10-e77208f7e5b9
 1. https://www.mundodocker.com.br/o-que-e-docker/
+1. https://imasters.com.br/desenvolvimento/definicao-restricoes-e-beneficios-modelo-de-arquitetura-rest/?trace=1519021197&source=single
