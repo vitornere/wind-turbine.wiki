@@ -14,7 +14,6 @@
 * [Diagrama de Classes](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#51-diagrama-de-classes)
 * [Diagrama de Pacotes](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#52-diagrama-de-pacotes)
 * [Diagrama de Sequência](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#53-diagrama-de-sequ%C3%AAncia)
-* [Diagrama de Domínio](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#54-diagrama-de-dom%C3%ADnio)
 ### Implementação
 * [Mobile](https://github.com/vitornere/wind-turbine/wiki/Mobile)
 * [Web](https://github.com/vitornere/wind-turbine/wiki/Web)
