@@ -9,7 +9,7 @@
 
 * Após efetuar a conexão, ao abrir o aplicativo, as informações são carregadas automaticamente.
 
-![](https://i.imgur.com/zLYOMOE.png)
+![](https://i.imgur.com/PlC2sQn.png)
 
 **Observação:** Se a conexão não for estabelecida, a seguinte tela ira aparecer no aplicativo.
 
@@ -18,6 +18,8 @@
 ### 2. Como visualizar os dados do aerogerador em tempo real?
 
 * Ao abrir a aplicação pelo endereço aerogerador.fga, estando conectado a rede aerogerador, os dados são apresentados automaticamente. Como pode ser visualizado na imagem abaixo:
+
+![](https://i.imgur.com/PlC2sQn.png)
 
 ### 3. Como comparar dois anos diferentes referente a um dado específico?
 
@@ -40,6 +42,8 @@
 ### 2. Como visualizar os dados do aerogerador em tempo real?
 
 * Após efetuar a conexão, ao abrir o aplicativo no browser, as informações são carregadas automaticamente.
+
+![](https://i.imgur.com/TJb4Crl.png)
 
 ### 3. Como fazer download de dados do aerogerador em determinado período de tempo?
 
