@@ -82,7 +82,7 @@ Prover uma arquitetura de sistemas para comunicação de dados entre suas partes
 
 ![Imgur](https://i.imgur.com/Uev4EZC.jpg)
 
-[Clique para ampliar](https://imgur.com/Uev4EZC)
+[Clique para ampliar](https://i.imgur.com/Uev4EZC.jpg)
 
 ## 5.2 Diagrama de Pacotes
 
