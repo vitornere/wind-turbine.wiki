@@ -67,10 +67,10 @@
 ![](https://imgur.com/AqeLgZe.png)
 
 * Seleciona-se o Período final:
-![](https://imgur.com/ofolVDr.png)
+![](https://imgur.com/722Hq82.png)
 
 * Seleciona-se o botão avançar. Uma tabela com as informações é gerado, caso haja dados e o botão de download aparece.
-![](https://imgur.com/722Hq82.png)
+![](https://imgur.com/ofolVDr.png)
 
 * Pressiona-se o botão de download. Download é realizado.
 ![](https://imgur.com/q7JswT6.png)
