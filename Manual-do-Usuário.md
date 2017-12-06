@@ -25,7 +25,7 @@
 
 * A tela inicial da aplicação, onde apresenta-se os dados em tempo real, ao clicar em um dado (por exemplo corrente), a seguinte tela aparece.
 
-![](https://i.imgur.com/HPjutiM.png)
+![](https://imgur.com/HPjutiM)
 
 * Nessa tela seleciona-se 2 períodos (anos).
 
