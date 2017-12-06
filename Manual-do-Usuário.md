@@ -29,9 +29,15 @@
 
 * Nessa tela seleciona-se 2 períodos (anos).
 
-* Clica-se em gerar gráfico.
+![](https://imgur.com/yOMpX0E.png)
 
-* O gráfico comparativo é gerado e os dados de menor e valor valores do ano (classificado por mês) é informado.
+* Clica-se em gerar gráfico, e o gráfico comparativo é gerado e os dados de menor e valor valores do ano (classificado por mês) é informado.
+
+![](https://imgur.com/a/MZnxc.png)
+
+* Nesta página encontram-se também algumas estatistificas sobre o dado em cada ano.
+
+![](https://imgur.com/a/iQNCD.png)
 
 ## Web
 
