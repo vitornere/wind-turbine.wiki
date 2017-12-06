@@ -14,11 +14,16 @@
 * [Diagrama de Classes](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#51-diagrama-de-classes)
 * [Diagrama de Pacotes](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#52-diagrama-de-pacotes)
 * [Diagrama de Sequência](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#53-diagrama-de-sequ%C3%AAncia)
-### Implementação
-* [Mobile](https://github.com/vitornere/wind-turbine/wiki/Mobile)
-* [Web](https://github.com/vitornere/wind-turbine/wiki/Web)
-* [API](https://github.com/vitornere/wind-turbine/wiki/API)
-* [Teste](https://github.com/vitornere/wind-turbine/wiki/Teste)
+
+### Visão Lógica
+* [API](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#api)
+#### [Web](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#web)
+* [Models](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#models)
+* [Components](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#componentes)
+* [Services](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#services)
+#### [Mobile](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#mobile)
+
+### [Diagrama de Sequência](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#53-diagrama-de-sequ%C3%AAncia)
 
 ### Tutoriais
 * [Ambiente API](https://github.com/vitornere/wind-turbine/wiki/Ambiente-API)
