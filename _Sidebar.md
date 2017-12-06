@@ -16,7 +16,7 @@
 * [Diagrama de Sequência](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#53-diagrama-de-sequ%C3%AAncia)
 
 ### Visão Lógica
-* [API](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#api)
+#### [API](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#api)
 #### [Web](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#web)
 * [Models](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#models)
 * [Components](https://github.com/vitornere/wind-turbine/wiki/Arquitetura#componentes)
