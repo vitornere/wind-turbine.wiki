@@ -23,7 +23,9 @@
 
 ### 3. Como comparar dois anos diferentes referente a um dado específico?
 
-* A tela inicial da aplicação, onde apresenta-se os dados em tempo real, ao clicar em um dado, a seguinte tela aparece.
+* A tela inicial da aplicação, onde apresenta-se os dados em tempo real, ao clicar em um dado (por exemplo corrente), a seguinte tela aparece.
+
+![](https://i.imgur.com/HPjutiM.png)
 
 * Nessa tela seleciona-se 2 períodos (anos).
 
@@ -43,7 +45,7 @@
 
 * Após efetuar a conexão, ao abrir o aplicativo no browser, as informações são carregadas automaticamente.
 
-![](https://i.imgur.com/TJb4Crl.png)
+![](https://i.imgur.com/TJb4Crl)
 
 ### 3. Como fazer download de dados do aerogerador em determinado período de tempo?
 
