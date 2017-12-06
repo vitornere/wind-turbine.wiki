@@ -37,7 +37,7 @@
 
 * Nesta página encontram-se também algumas estatistificas sobre o dado em cada ano.
 
-![](https://imgur.com/O8Nehs6)
+![](https://imgur.com/O8Nehs6.png)
 
 ## Web
 
