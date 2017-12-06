@@ -33,11 +33,11 @@
 
 * Clica-se em gerar gráfico, e o gráfico comparativo é gerado e os dados de menor e valor valores do ano (classificado por mês) é informado.
 
-![](https://imgur.com/a/MZnxc.png)
+![](https://imgur.com/YqI8nW5.png)
 
 * Nesta página encontram-se também algumas estatistificas sobre o dado em cada ano.
 
-![](https://imgur.com/a/iQNCD.png)
+![](https://imgur.com/O8Nehs6)
 
 ## Web
 
