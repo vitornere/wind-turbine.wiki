@@ -25,7 +25,7 @@
 
 * A tela inicial da aplicação, onde apresenta-se os dados em tempo real, ao clicar em um dado (por exemplo corrente), a seguinte tela aparece.
 
-![](https://imgur.com/HPjutiM)
+![](https://imgur.com/HPjutiM.png)
 
 * Nessa tela seleciona-se 2 períodos (anos).
 
@@ -45,7 +45,7 @@
 
 * Após efetuar a conexão, ao abrir o aplicativo no browser, as informações são carregadas automaticamente.
 
-![](https://i.imgur.com/TJb4Crl)
+![](https://i.imgur.com/TJb4Crl.png)
 
 ### 3. Como fazer download de dados do aerogerador em determinado período de tempo?
 
