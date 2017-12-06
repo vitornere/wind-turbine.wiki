@@ -5,7 +5,6 @@
 
 A aplicação possui o propósito de facilitar a aquisição e monitoramento dos dados gerados pelo aerogerador, sendo que estes dados e suas respectivas métricas são:
 
-* Velocidade do vento em metros por segundo.
 * Corrente em amperes.
 * Tensão elétrica em volts.
 * Potência em Watts.
