@@ -57,12 +57,20 @@
 
 * Na tela inicial do aplicativo, pode-se visualizar canto superior direito com 3 ícones. Ao clicar no ícone histórico entra-se no funcionalidade.
 
+![](https://imgur.com/r0D1UM6.png)
+
 * Seleciona-se as informações desejadas:
 
+![](https://imgur.com/Pb8pndP.png)
+
 * Seleciona-se o período inicial:
+![](https://imgur.com/AqeLgZe.png)
 
 * Seleciona-se o Período final:
+![](https://imgur.com/722Hq82.png)
 
-* Seleciona-se o botão %%%%. Uma tabela com as informações é gerado e o botão de download aparece.
+* Seleciona-se o botão avançar. Uma tabela com as informações é gerado, caso haja dados e o botão de download aparece.
+![](https://imgur.com/722Hq82.png)
 
 * Pressiona-se o botão de download. Download é realizado.
+![](https://imgur.com/q7JswT6.png)
