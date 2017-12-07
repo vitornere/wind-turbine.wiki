@@ -1,4 +1,4 @@
-![](https://i.imgur.com/TAAAlWh.png)
+![](https://i.imgur.com/7p0mBpl.png)
 ## **Aerogerador Vertical**
 * [Licensa](https://github.com/vitornere/wind-turbine/blob/devel/LICENSE)
 
